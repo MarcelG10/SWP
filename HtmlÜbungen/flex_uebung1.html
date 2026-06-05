@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Flex Box Übung</title>
+    <link rel="stylesheet" href="css/reset.css">
+</head>
+<style>
+    body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+
+
+.fix {
+    width: 50px;
+    height: 50px;
+    background-color: violet;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+
+.oben {
+    display: flex;
+    justify-content: left ;
+    margin-top: 0px;
+    margin-bottom: 80px;
+}
+
+.willkommen {
+    background-color: lightblue;
+    width: 460px;
+    height: 300px;
+    padding: 20px;
+    position: relative;
+}
+
+.klein {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+}
+
+
+.unten {
+    background-color: rgb(255, 255, 0);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.feld {
+    width: 30px;
+    height: 30px;
+    background-color: lightblue;
+}
+
+
+
+
+
+
+</style>
+<body>
+
+    <div class="fix"></div>
+
+    <div class="oben">
+        <div class="willkommen">
+            <h2>Willkommen!</h2>
+            <ul>
+                <li>Eins</li>
+                <li>Zwei</li>
+                <li>Drei</li>
+                
+            </ul>
+            <div class="klein"></div>
+        </div>
+    </div>
+
+    <div class="unten">
+        <div class="feld"></div>
+        <div class="feld"></div>
+        <div class="feld"></div>
+        <div class="feld"></div>
+    </div>
+
+</body>
+</html>

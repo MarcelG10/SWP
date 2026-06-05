@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Craps Würfelspiel</title>
+
+  <link rel="stylesheet" href="css/crapsgame.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Einfaches Craps</h1>
+
+    <div class="rules">
+      <h2>Spielregeln</h2>
+      <strong>Come-Out Roll:</strong><br>
+      • 7 oder 11 = Gewinn<br>
+      • 2, 3 oder 12 = Verlust<br>
+      • sonst = Point setzen<br><br>
+      <strong>Point-Phase:</strong><br>
+      • nochmal den Point würfeln = Gewinn<br>
+      • 7 = Verlust
+    </div>
+
+    <div class="stats">
+      <div>Guthaben: <span id="balance">100</span> €</div>
+      <div>Einsatz: <span id="currentBet">0</span> €</div>
+    </div>
+
+    <div class="controls">
+      <input id="betInput" type="number" min="1" placeholder="Einsatz eingeben" />
+      <div class="buttons">
+        <button onclick="addBet(5)">+5</button>
+        <button onclick="addBet(10)">+10</button>
+        <button onclick="addBet(20)">+20</button>
+      </div>
+      <div class="buttons">
+        <button onclick="roll()">Würfeln</button>
+        <button onclick="resetGame()">Neu starten</button>
+      </div>
+    </div>
+
+    <div class="dice-area">
+      <div class="die" id="die1">1</div>
+      <div class="die" id="die2">1</div>
+    </div>
+
+    <div class="message info" id="message">Setze Einsatz und würfle.</div>
+
+    <div class="history">
+      <h3>Verlauf</h3>
+      <ul id="logList"></ul>
+    </div>
+  </div>
+
+  <script src="js/crapsgame.js"></script>
+
+</body>
+
+</html>
