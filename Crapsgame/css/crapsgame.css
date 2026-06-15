@@ -45,3 +45,57 @@ h1 {
   padding: 10px 12px;
   border-radius: 12px;
 }
+
+.stats span {
+  color: #c8ffd6;
+  font-weight: 700;
+}
+
+.controls {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+input {
+  background: #10321f;
+  color: #fff;
+  border: 1px solid #2d6a42;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  cursor: pointer;
+  background: #ffcc4d;
+  color: #1a1a1a;
+}
+
+.dice-area {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.die {
+  width: 88px;
+  height: 88px;
+  background: #f7f6ef;
+  color: #1a1a1a;
+  display: grid;
+  place-items: center;
+  font-size: 2.5rem;
+  border-radius: 16px;
+  border: 3px solid #3c7634;
+}
