@@ -115,3 +115,26 @@ function roll() {
   updateUI();
   showMessage(text, type);
 }
+
+function addLog(text) {
+  const li = document.createElement("li");
+  li.textContent = text;
+  logList.insertBefore(li, logList.firstChild);
+  if (logList.childElementCount > 20) {
+    logList.removeChild(logList.lastChild);
+  }
+}
+
+function resetGame() {
+  balance = 100;
+  bet = 0;
+  point = null;
+  die1.textContent = "1";
+  die2.textContent = "1";
+  document.getElementById("betInput").value = "";
+  logList.innerHTML = "";
+  showMessage("Setze Einsatz und würfle.", "info");
+  updateUI();
+}
+
+updateUI();
