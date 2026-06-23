@@ -1,150 +1,54 @@
-body {
+﻿body {
   margin: 0;
-  padding: 18px;
-  font-family: "Segoe UI", sans-serif;
+  font-family: sans-serif;
   background: #1c3b22;
-  color: #f7f7f7;
+  color: white;
   display: flex;
   justify-content: center;
 }
 
 .container {
-  width: min(420px, 100%);
+  width: 400px;
   background: #224430;
-  border-radius: 16px;
-  padding: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  padding: 15px;
 }
 
 h1 {
-  margin: 0 0 14px 0;
   text-align: center;
 }
 
-.rules,
-.message,
-.stats,
-.controls,
-.history {
-  margin-bottom: 14px;
-}
-
-.rules {
-  background: #163421;
-  border: 1px solid #3f7d4f;
-  border-radius: 12px;
-  padding: 12px;
-  line-height: 1.6;
-  font-size: 0.95rem;
-}
-
-.stats {
-  display: flex;
-  justify-content: space-between;
-  background: #183923;
-  padding: 10px 12px;
-  border-radius: 12px;
-}
-
-.stats span {
-  color: #c8ffd6;
-  font-weight: 700;
-}
-
-.controls {
-  display: grid;
-  gap: 10px;
-}
-
-input,
-button {
+input, button {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
   border: none;
-  border-radius: 10px;
-  padding: 10px;
-  font-size: 1rem;
-}
-
-input {
-  background: #10321f;
-  color: #fff;
-  border: 1px solid #2d6a42;
-}
-
-.buttons {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
 }
 
 button {
-  cursor: pointer;
-  background: #ffcc4d;
-  color: #1a1a1a;
+  background: gold;
 }
 
 .dice-area {
   display: flex;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .die {
-  width: 88px;
-  height: 88px;
-  background: #f7f6ef;
-  color: #1a1a1a;
+  width: 60px;
+  height: 60px;
+  background: white;
+  color: black;
   display: grid;
   place-items: center;
-  font-size: 2.5rem;
-  border-radius: 16px;
-  border: 3px solid #3c7634;
+  font-size: 24px;
 }
- 
+
 .message {
-  background: #163421;
-  border-radius: 12px;
-  padding: 12px;
   text-align: center;
-  font-weight: 700;
-  min-height: 52px;
-}
-
-.message.win {
-  color: #b8ffb2;
-}
-
-.message.lose {
-  color: #ffb2b2;
-}
-
-.message.info {
-  color: #ffe5a8;
+  margin: 10px 0;
 }
 
 .history {
-  background: #163421;
-  border-radius: 12px;
-  padding: 12px;
-}
-
-.history h3 {
-  margin: 0 0 10px 0;
-  color: #c8ffd6;
-  font-size: 0.95rem;
-}
-
-.history ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  max-height: 140px;
-  overflow-y: auto;
-}
-
-.history li {
-  background: #122916;
-  border-radius: 8px;
-  padding: 8px;
-  margin-bottom: 8px;
-  font-size: 0.95rem;
+  font-size: 14px;
 }
